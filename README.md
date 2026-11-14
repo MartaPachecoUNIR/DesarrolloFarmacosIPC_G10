@@ -28,7 +28,6 @@ El programa ayudaría a los investigadores a diseñar fármacos frente a diversa
 ## Índice
 
 - [Guía de instalación](#Guía-de-instalación)
-- [Workflow](#Workflow)
 - [Funcionamiento interno](#Funcionamiento-interno)
 - [Entradas y Salidas](#Entradas-y-Salidas)
 - [Interpretación biológica](#Interpretación-biológica)
@@ -45,11 +44,6 @@ Tras esto, el usuario podrá ejecutar el código usando el gestor de código de 
 También se recomienda el uso de un entorno virtual dedicado, para así poder evitar posibles futuras incompatibilidades entre librerías.
 
 Una vez hecho lo anterior, el usuario tan solo deberá ejecutar el fichero main.py desde su gestor, con el input y los parámetros propicios para su análisis.
-
----
-
-## Workflow
-
 
 ---
 
